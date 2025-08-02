@@ -1,0 +1,4 @@
+com\eztest\login\steps\StepsLogin.class
+com\eztest\login\AppTest.class
+com\eztest\login\runner\TestRunner.class
+com\eztest\login\steps\Hooks.class
